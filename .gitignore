@@ -1,0 +1,29 @@
+# Dependencies and generated output
+node_modules/
+.pnpm-store/
+unpackage/
+dist/
+build/
+coverage/
+.hbuilderx/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+~$*
+
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+*.local
+*.keystore
+*.jks
+*.pem
+*.key
+*.p12
+*.pfx
+*.apk
+*.aab
